@@ -63,3 +63,7 @@ install.
   into decoding flashes with the camera. Kept for reference; not used in the
   app.
 - `docs/architecture` — design notes and decisions.
+
+## Licence
+
+© 2026 Erik Fazlla. [All rights reserved](LICENSE).
